@@ -1,0 +1,1 @@
+[![Download on the App Store](https://linkmaker.itunes.apple.com/assets/shared/badges/en-us/appstore-lrg.svg)](https://itunes.apple.com/us/app/binary-shark/id1347714736?mt=8)
